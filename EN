@@ -1,0 +1,55 @@
+<div id="container" style="font-family: 'Segoe UI', Arial, sans-serif; border: 1px solid #ddd; padding: 15px; border-radius: 4px;">
+    <div style="text-align: right; margin-bottom: 15px;">
+        <button onclick="changeLang('zh')" id="btnZh" style="background: #0078d4; color: white; border: none; padding: 5px 12px; cursor: pointer; border-radius: 2px;">中文</button>
+        <button onclick="changeLang('en')" id="btnEn" style="background: #f3f2f1; color: #333; border: none; padding: 5px 12px; cursor: pointer; border-radius: 2px;">English</button>
+    </div>
+
+    <div id="contentZh">
+        <h3 style="color: #0078d4;">商业保险报销指南</h3>
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr style="background: #f3f2f1;">
+                <th style="padding: 8px; border: 1px solid #ddd;">项目</th>
+                <th style="padding: 8px; border: 1px solid #ddd;">比例</th>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border: 1px solid #ddd;">门诊</td>
+                <td style="padding: 8px; border: 1px solid #ddd;">90%</td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="contentEn" style="display: none;">
+        <h3 style="color: #0078d4;">Commercial Insurance Guide</h3>
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr style="background: #f3f2f1;">
+                <th style="padding: 8px; border: 1px solid #ddd;">Item</th>
+                <th style="padding: 8px; border: 1px solid #ddd;">Ratio</th>
+            </tr>
+            <tr>
+                <td style="padding: 8px; border: 1px solid #ddd;">Outpatient</td>
+                <td style="padding: 8px; border: 1px solid #ddd;">90%</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<script>
+function changeLang(lang) {
+    const zh = document.getElementById('contentZh');
+    const en = document.getElementById('contentEn');
+    const bZ = document.getElementById('btnZh');
+    const bE = document.getElementById('btnEn');
+
+    if (lang === 'zh') {
+        zh.style.display = 'block';
+        en.style.display = 'none';
+        bZ.style.background = '#0078d4'; bZ.style.color = 'white';
+        bE.style.background = '#f3f2f1'; bE.style.color = '#333';
+    } else {
+        zh.style.display = 'none';
+        en.style.display = 'block';
+        bE.style.background = '#0078d4'; bE.style.color = 'white';
+        bZ.style.background = '#f3f2f1'; bZ.style.color = '#333';
+    }
+}
+</script>
